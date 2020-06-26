@@ -1,14 +1,14 @@
 # Analytics
 
-The `Analytics` component is there to integrate Google Analytics (GA) into your projects using [react-ga](https://github.com/react-ga/react-ga). For more info on how to use the GA tool just visit the github repo of `react-ga`. This component has already a buildin listener to `history` changes. That means that all internal rout changes in our Single Page Application are logged to GA.
+The `Analytics` component is there to integrate Google Analytics (GA) into your projects using [react-ga](https://github.com/react-ga/react-ga). For more info on how to use the GA tool just visit the github repo of `react-ga`. This component has already a build in listener to `history` changes. That means that all internal rout changes in our Single Page Application are logged to GA.
 
 There is only one required property for this component and that is `trackingID` (your Google Analytics tracking ID in the Format UA-000000-01).
 
-This componenta takes care to display a policy dialog at the bottom of your page and disable Google Analytics if the user opts out of it. With the property `isOptOut` you can defined if the GA is a opt-out feature (othervise it will by default a opt-in feature).
+This component takes care to display a policy dialog at the bottom of your page and disable Google Analytics if the user opts out of it. With the property `isOptOut` you can defined if the GA is a opt-out feature (otherwise it will by default a opt-in feature).
 
 With setting the `handlePolicyClick` property a `Policy` button will be shown in the dialog. It is recommended to use this and rout the user to your Privacy Policy.
 
-To customise the dialog labels you can use followinf properties:
+To customise the dialog labels you can use following properties:
 * policyLabel
 * declineLabel
 * acceptLabel
